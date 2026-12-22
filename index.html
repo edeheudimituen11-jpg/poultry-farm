@@ -11,6 +11,7 @@
       h2 { color: #2e7d32; }
       .product { background: white; border-radius: 10px; padding: 15px; margin-bottom: 15px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
       .product h3 { margin: 0 0 5px; }
+.product img { width: 100%; border-radius: 8px; margin-bottom: 10px; }
       .price { color: #2e7d32; font-weight: bold; font-size: 20px; }
       footer { background: #333; color: white; text-align: center; padding: 20px; }
     </style>
@@ -44,6 +45,12 @@
           products.forEach(function (p) {
             const card = document.createElement("div");
             card.className = "product";
+if (p.image_url) {
+  const img = document.createElement("img");
+  img.src = p.image_url;
+  img.alt = p.name;
+  card.appendChild(img);
+}
             const name = document.createElement("h3");
             name.textContent = p.name;
             const desc = document.createElement("p");
