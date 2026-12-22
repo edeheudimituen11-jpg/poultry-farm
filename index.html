@@ -4,29 +4,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Hoppies Poultry Farm</title>
     <style>
-      body {
-        font-family: Arial, sans-serif;
-        margin: 0;
-        background: #fffaf0;
-        color: #333;
-        line-height: 1.6;
-      }
-      header {
-        background: #2e7d32;
-        color: white;
-        text-align: center;
-        padding: 40px 20px;
-      }
+      body { font-family: Arial, sans-serif; margin: 0; background: #fffaf0; color: #333; line-height: 1.6; }
+      header { background: #2e7d32; color: white; text-align: center; padding: 40px 20px; }
       header h1 { margin: 0 0 10px; font-size: 32px; }
       section { padding: 20px; max-width: 600px; margin: auto; }
       h2 { color: #2e7d32; }
-      li { font-size: 18px; margin-bottom: 6px; }
-      footer {
-        background: #333;
-        color: white;
-        text-align: center;
-        padding: 20px;
-      }
+      .product { background: white; border-radius: 10px; padding: 15px; margin-bottom: 15px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+      .product h3 { margin: 0 0 5px; }
+      .price { color: #2e7d32; font-weight: bold; font-size: 20px; }
+      footer { background: #333; color: white; text-align: center; padding: 20px; }
     </style>
   </head>
   <body>
@@ -36,14 +22,43 @@
     </header>
     <section>
       <h2>What We Sell</h2>
-      <ul>
-        <li>Eggs</li>
-        <li>Chicks</li>
-        <li>Live birds</li>
-      </ul>
+      <div id="products">Loading products...</div>
     </section>
     <footer>
       <p>Call us: 07030201926</p>
     </footer>
+
+    <script>
+      const SUPABASE_URL = "https://nzbqpphyljjfdensjgkd.supabase.co";
+      const SUPABASE_KEY = "sb_publishable_TI4OmxXPhz6Hzn_JCccN3A_Ne7UiDBr";
+
+      async function loadProducts() {
+        const box = document.getElementById("products");
+        try {
+          const res = await fetch(SUPABASE_URL + "/rest/v1/products?select=*&order=id", {
+            headers: { apikey: SUPABASE_KEY, Authorization: "Bearer " + SUPABASE_KEY }
+          });
+          if (!res.ok) throw new Error("Request failed");
+          const products = await res.json();
+          box.textContent = "";
+          products.forEach(function (p) {
+            const card = document.createElement("div");
+            card.className = "product";
+            const name = document.createElement("h3");
+            name.textContent = p.name;
+            const desc = document.createElement("p");
+            desc.textContent = p.description || "";
+            const price = document.createElement("div");
+            price.className = "price";
+            price.textContent = "₦" + Number(p.price).toLocaleString();
+            card.append(name, desc, price);
+            box.appendChild(card);
+          });
+        } catch (e) {
+          box.textContent = "Sorry, products could not load. Please call us.";
+        }
+      }
+      loadProducts();
+    </script>
   </body>
 </html>
