@@ -13,6 +13,7 @@
       .product h3 { margin: 0 0 5px; }
 .product img { width: 100%; border-radius: 8px; margin-bottom: 10px; }
       .price { color: #2e7d32; font-weight: bold; font-size: 20px; }
+.order { display: inline-block; margin-top: 10px; background: #25D366; color: white; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: bold; }
       footer { background: #333; color: white; text-align: center; padding: 20px; }
     </style>
   </head>
@@ -59,6 +60,12 @@ if (p.image_url) {
             price.className = "price";
             price.textContent = "₦" + Number(p.price).toLocaleString();
             card.append(name, desc, price);
+const order = document.createElement("a");
+order.className = "order";
+order.textContent = "Order on WhatsApp";
+order.target = "_blank";
+order.href = "https://wa.me/2348162778841?text=" + encodeURIComponent("Hello, I want to order: " + p.name + " (₦" + Number(p.price).toLocaleString() + ")");
+card.append(name, desc, price, order);
             box.appendChild(card);
           });
         } catch (e) {
