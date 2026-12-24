@@ -1,100 +1,265 @@
 <!DOCTYPE html>
-<html>
-  <head>
-<meta name="description" content="Hoppies Poultry is a poultry farm. Visit our website to learn about us.">
-<meta name="google-site-verification" content="T-Vcc0SNvcu0uI3MxUumugrots3xpUTkO4tfw4NBwwk" />
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Hoppies Poultry Farm</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-    <style>
-      body { font-family: 'Poppins', Arial, sans-serif; margin: 0; background: #fff8ee; color: #333; line-height: 1.6; overflow-x: hidden; }
-      header { background: linear-gradient(135deg, #b71c1c, #1b5e20); color: white; text-align: center; padding: 45px 20px 35px; border-bottom: 6px solid #ffd700; }
-      header h1 { font-family: 'Mountains of Christmas', cursive; font-size: 44px; margin: 0 0 10px; text-shadow: 2px 2px 4px rgba(0,0,0,0.4); }
-      header p { margin: 0; font-size: 16px; }
-      .banner { background: #ffd700; color: #7a0000; text-align: center; font-weight: 600; padding: 12px 15px; }
-      section { padding: 20px; max-width: 600px; margin: auto; }
-      h2 { font-family: 'Mountains of Christmas', cursive; color: #b71c1c; font-size: 34px; text-align: center; }
-      .product { background: white; border-radius: 14px; padding: 15px; margin-bottom: 20px; border-top: 5px solid #b71c1c; box-shadow: 0 3px 10px rgba(0,0,0,0.12); }
-      .product h3 { margin: 0 0 5px; color: #1b5e20; }
-      .product img { width: 100%; border-radius: 8px; margin-bottom: 10px; }
-      .price { color: #b71c1c; font-weight: 600; font-size: 22px; }
-      .order { display: inline-block; margin-top: 10px; background: #25D366; color: white; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; }
-      footer { background: #1b5e20; color: white; text-align: center; padding: 25px 20px; border-top: 6px solid #ffd700; }
-      footer a { color: #ffd700; }
-      .snow { position: fixed; top: -30px; color: #bfdcf5; text-shadow: 0 0 4px rgba(0,0,0,0.25); pointer-events: none; z-index: 5; animation: fall linear infinite; }
-      @keyframes fall { to { transform: translateY(105vh) rotate(360deg); } }
-    </style>
-  </head>
-  <body>
-    <header>
-      <h1>🎄 Hoppies Poultry Farm 🎄</h1>
-      <p>Fresh, healthy poultry from our farm to your table.</p>
-    </header>
-    <div class="banner">🎅 Merry Christmas! Order your fresh birds and eggs for the festive season 🎁</div>
-    <section>
-      <h2>What We Sell</h2>
-      <div id="products">Loading products...</div>
-    </section>
-    <footer>
-      <p>Call us: <a href="tel:07030201926">07030201926</a></p>
-      <p>WhatsApp: <a href="https://wa.me/2348162778841">08162778841</a></p>
-      <p>🎄 Merry Christmas and a Happy New Year! 🎄</p>
-    </footer>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoppies Poultry Farm | Fresh Eggs, Broilers and Cockerels</title>
+<meta name="description" content="Hoppies Poultry Farm sells fresh eggs, live broilers, cockerels and hen manure straight from the farm. Order on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#1f4d2b;--green2:#2e7d3f;--sun:#f5b82e;--cream:#fff8e6;--bg:#fffdf7;--ink:#1d2a20;--muted:#5d6b60;--line:#e8e2cf;--red:#c8442f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 'Nunito Sans',Arial,sans-serif;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+h1,h2,h3{font-family:'Outfit',Arial,sans-serif;line-height:1.12;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.top{background:var(--green);color:#fff;font-size:14px;text-align:center;padding:8px 12px}
+.top a{color:var(--sun);font-weight:700;text-decoration:none}
+header{position:sticky;top:0;z-index:30;background:rgba(255,253,247,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font:700 20px 'Outfit',sans-serif;text-decoration:none;color:var(--green)}
+.logo i{width:38px;height:38px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:var(--sun);display:grid;place-items:center;font-style:normal;color:var(--green)}
+nav{display:flex;gap:24px;align-items:center;font-weight:600;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--green2)}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font:600 16px 'Outfit',sans-serif;text-decoration:none;background:var(--sun);color:var(--green);border:2px solid var(--sun)}
+.btn:hover{filter:brightness(1.06)}
+.btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.menu{display:none;border:2px solid var(--line);background:#fff;border-radius:12px;width:44px;height:44px;font-size:20px;cursor:pointer}
+.hero{background:linear-gradient(160deg,var(--green) 0%,#2d6a3d 100%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:64px}
+.hero h1{font-size:clamp(38px,6.4vw,62px);font-weight:700;margin-bottom:18px}
+.hero h1 span{color:var(--sun)}
+.hero p{font-size:19px;opacity:.92;max-width:48ch;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.visual{position:relative;aspect-ratio:1/1;max-width:420px;width:100%;margin-left:auto;border-radius:36px;background:var(--cream) center/cover no-repeat;box-shadow:0 20px 50px rgba(0,0,0,.28);display:grid;place-items:center;font-size:110px}
+.visual b{position:absolute;left:-14px;bottom:26px;background:var(--sun);color:var(--green);font:700 15px 'Outfit',sans-serif;padding:10px 18px;border-radius:999px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.trust{background:var(--cream);border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding-top:20px;padding-bottom:20px}
+.trust div{font:600 15px 'Outfit',sans-serif;color:var(--green);text-align:center}
+section{padding:72px 0}
+.head{text-align:center;max-width:620px;margin:0 auto 38px}
+.head h2{font-size:clamp(30px,5vw,44px);color:var(--green);margin-bottom:12px}
+.head p{margin:0;color:var(--muted)}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.product{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 4px 14px rgba(31,77,43,.07)}
+.product img,.noimg{width:100%;height:210px;object-fit:cover;display:block;background:var(--cream)}
+.noimg{display:grid;place-items:center;font-size:64px}
+.pbody{padding:20px;display:flex;flex-direction:column;flex:1}
+.pbody h3{font-size:22px;color:var(--green);margin-bottom:6px}
+.pbody p{margin:0 0 16px;color:var(--muted);flex:1}
+.price{display:inline-block;align-self:flex-start;background:var(--cream);color:var(--green);font:700 22px 'Outfit',sans-serif;padding:4px 16px;border-radius:999px;margin-bottom:14px}
+.order{display:block;text-align:center;padding:13px;border-radius:14px;background:#1faa59;color:#fff;font:600 16px 'Outfit',sans-serif;text-decoration:none}
+.order:hover{filter:brightness(1.08)}
+.state{grid-column:1/-1;text-align:center;padding:30px;background:#fff;border:1px dashed var(--line);border-radius:18px;color:var(--muted)}
+.state button{margin-top:12px;padding:10px 22px;border-radius:999px;border:0;background:var(--sun);color:var(--green);font:600 15px 'Outfit',sans-serif;cursor:pointer}
+.alt{background:var(--cream)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.about h2{font-size:clamp(30px,5vw,42px);color:var(--green);margin-bottom:14px}
+.about ul{list-style:none;padding:0;margin:18px 0 0}
+.about li{padding:8px 0 8px 34px;position:relative;font-weight:600}
+.about li::before{content:"✓";position:absolute;left:0;top:7px;width:24px;height:24px;border-radius:50%;background:var(--green2);color:#fff;font-size:14px;display:grid;place-items:center}
+.step{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.step span{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--sun);color:var(--green);font:700 20px 'Outfit',sans-serif;margin-bottom:14px}
+.step h3{font-size:21px;color:var(--green);margin-bottom:6px}
+.step p{margin:0;color:var(--muted)}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 22px;margin:0 auto 12px;max-width:720px}
+summary{cursor:pointer;font:600 18px 'Outfit',sans-serif;color:var(--green);display:flex;justify-content:space-between;list-style:none}
+summary::after{content:"+";color:var(--green2);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--muted)}
+.cta{background:var(--green);color:#fff;text-align:center}
+.cta h2{font-size:clamp(30px,5vw,44px);margin-bottom:12px}
+.cta p{opacity:.9;max-width:50ch;margin:0 auto 26px}
+.cinfo{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 40px;margin-top:30px;font-size:17px}
+.cinfo small{display:block;opacity:.7;font-size:13px}
+.cinfo a{text-decoration:none;font-weight:700}
+footer{background:#14331d;color:#cfe0d3;text-align:center;padding:24px 0;font-size:14px}
+.float{display:none}
+@media(max-width:760px){
+.menu{display:block}
+nav{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);align-items:stretch}
+nav.open{display:flex}
+nav a{padding:16px 20px;border-top:1px solid var(--line)}
+.hero .wrap{grid-template-columns:1fr;padding-top:40px;padding-bottom:44px}
+.visual{margin:0 auto;max-width:300px}
+.visual b{left:10px}
+.trust .wrap{grid-template-columns:1fr 1fr}
+.about{grid-template-columns:1fr}
+section{padding:52px 0}
+.float{display:block;position:fixed;right:16px;bottom:16px;z-index:40;background:#1faa59;color:#fff;font:600 16px 'Outfit',sans-serif;padding:13px 20px;border-radius:999px;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+}
+</style>
+</head>
+<body>
+<div class="top">Call <a href="tel:07030201926">07030201926</a> or <a href="https://wa.me/2348162778841?text=Hello%20Hoppies%20Poultry%20Farm%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">WhatsApp us</a> to order</div>
+<header><div class="wrap">
+  <a class="logo" href="#top"><i>H</i>Hoppies Poultry</a>
+  <button class="menu" id="menu" aria-label="Open menu">☰</button>
+  <nav id="nav"><a href="#products">Products</a><a href="#about">About</a><a href="#how">How to order</a><a href="#faq">FAQ</a><a class="btn" href="#contact">Contact</a></nav>
+</div></header>
 
-    <script>
-      const SUPABASE_URL = "https://nzbqpphyljjfdensjgkd.supabase.co";
-      const SUPABASE_KEY = "sb_publishable_TI4OmxXPhz6Hzn_JCccN3A_Ne7UiDBr";
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>Fresh eggs and healthy birds, <span>straight from our farm.</span></h1>
+    <p>Hoppies Poultry Farm raises its birds with care and sells directly to you. No middlemen, fair prices and quick replies.</p>
+    <div class="btns"><a class="btn" href="#products">Shop our products</a><a class="btn line" href="#contact">Talk to us</a></div>
+  </div>
+  <div class="visual" id="visual">🥚<b>Farm fresh</b></div>
+</div></div>
 
-      for (let i = 0; i < 25; i++) {
-        const s = document.createElement("div");
-        s.className = "snow";
-        s.textContent = "❄";
-        s.style.left = Math.random() * 100 + "vw";
-        s.style.fontSize = (10 + Math.random() * 14) + "px";
-        s.style.animationDuration = (6 + Math.random() * 8) + "s";
-        s.style.animationDelay = (-Math.random() * 10) + "s";
-        document.body.appendChild(s);
-      }
+<div class="trust"><div class="wrap">
+  <div>Raised with care</div><div>Direct from the farm</div><div>Fair prices</div><div>Order on WhatsApp</div>
+</div></div>
 
-      async function loadProducts() {
-        const box = document.getElementById("products");
-        try {
-          const res = await fetch(SUPABASE_URL + "/rest/v1/products?select=*&order=id", {
-            headers: { apikey: SUPABASE_KEY, Authorization: "Bearer " + SUPABASE_KEY }
-          });
-          if (!res.ok) throw new Error("Request failed");
-          const products = await res.json();
-          box.textContent = "";
-          products.forEach(function (p) {
-            const card = document.createElement("div");
-            card.className = "product";
-            if (p.image_url) {
-              const img = document.createElement("img");
-              img.src = p.image_url;
-              img.alt = p.name;
-              card.appendChild(img);
-            }
-            const name = document.createElement("h3");
-            name.textContent = p.name;
-            const desc = document.createElement("p");
-            desc.textContent = p.description || "";
-            const price = document.createElement("div");
-            price.className = "price";
-            price.textContent = "₦" + Number(p.price).toLocaleString();
-            const order = document.createElement("a");
-            order.className = "order";
-            order.textContent = "Order on WhatsApp";
-            order.target = "_blank";
-            order.href = "https://wa.me/2348162778841?text=" + encodeURIComponent("Hello, I want to order: " + p.name + " (₦" + Number(p.price).toLocaleString() + ")");
-            card.append(name, desc, price, order);
-            box.appendChild(card);
-          });
-        } catch (e) {
-          box.textContent = "Sorry, products could not load. Please call us.";
-        }
-      }
-      loadProducts();
-    </script>
-  </body>
+<section id="products"><div class="wrap">
+  <div class="head"><h2>What we sell</h2><p>Prices are always current. Tap the green button on any product to order.</p></div>
+  <div class="grid" id="list"><div class="state">Loading products...</div></div>
+</div></section>
+
+<section class="alt" id="about"><div class="wrap about">
+  <div>
+    <h2>A farm you can trust</h2>
+    <p>Hoppies Poultry Farm sells eggs, broilers, cockerels and hen manure for your kitchen, your events and your garden. You buy from the people who raise the birds, so you always know what you are getting.</p>
+    <ul><li>Healthy, well-fed birds</li><li>Clean, carefully handled eggs</li><li>Honest prices, clearly shown</li><li>Quick answers on WhatsApp</li></ul>
+  </div>
+  <div class="step" style="padding:34px">
+    <h3 style="font-size:26px">Need a bulk order?</h3>
+    <p style="margin:10px 0 20px">Planning an event or restocking a shop? Message us with the quantity and date and we will send you a price.</p>
+    <a class="order" href="https://wa.me/2348162778841?text=Hello%2C%20I%20want%20to%20make%20a%20bulk%20order." target="_blank" rel="noopener">Ask for a bulk price</a>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="head"><h2>How to order</h2><p>Three steps, no sign-up needed.</p></div>
+  <div class="grid">
+    <div class="step"><span>1</span><h3>Pick a product</h3><p>Choose what you need above and tap Order on WhatsApp.</p></div>
+    <div class="step"><span>2</span><h3>Confirm with us</h3><p>Your message opens with the product and price filled in. Add the quantity and your location.</p></div>
+    <div class="step"><span>3</span><h3>Get your order</h3><p>We agree on pickup or delivery and you receive your order.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="faq"><div class="wrap">
+  <div class="head"><h2>Common questions</h2></div>
+  <details><summary>Do you deliver?</summary><p>Yes, within our area. Message your location and we will confirm the delivery fee.</p></details>
+  <details><summary>How do I pay?</summary><p>We agree on payment on WhatsApp before your order is sent or collected.</p></details>
+  <details><summary>Is the price negotiable?</summary><p>Some products, like cockerels, have a little room. Ask when you order.</p></details>
+  <details><summary>Can I visit the farm?</summary><p>Yes. Message us first so we can plan a good time.</p></details>
+</div></section>
+
+<section class="cta" id="contact"><div class="wrap">
+  <h2>Ready to order?</h2>
+  <p>Call us or send a WhatsApp message. We reply as quickly as we can.</p>
+  <div class="btns" style="justify-content:center"><a class="btn" href="https://wa.me/2348162778841?text=Hello%20Hoppies%20Poultry%20Farm%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn line" href="tel:07030201926">Call now</a></div>
+  <div class="cinfo">
+    <div><small>Phone</small><a href="tel:07030201926">07030201926</a></div>
+    <div><small>WhatsApp</small><a href="https://wa.me/2348162778841?text=Hello%20Hoppies%20Poultry%20Farm%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">08162778841</a></div>
+    <div><small>Location</small>Your farm address, city</div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> Hoppies Poultry Farm. All rights reserved.</div></footer>
+<a class="float" href="https://wa.me/2348162778841?text=Hello%20Hoppies%20Poultry%20Farm%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+const SUPABASE_URL = "https://nzbqpphyljjfdensjgkd.supabase.co";
+const SUPABASE_KEY = "sb_publishable_TI4OmxXPhz6Hzn_JCccN3A_Ne7UiDBr";
+const WHATSAPP = "2348162778841";
+const CACHE_KEY = "hoppies-products";
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+const nav = document.getElementById("nav");
+document.getElementById("menu").onclick = () => nav.classList.toggle("open");
+nav.querySelectorAll("a").forEach(a => a.onclick = () => nav.classList.remove("open"));
+
+function readCache() { try { return JSON.parse(localStorage.getItem(CACHE_KEY)); } catch (e) { return null; } }
+function writeCache(d) { try { localStorage.setItem(CACHE_KEY, JSON.stringify(d)); } catch (e) {} }
+
+async function fetchProducts() {
+  const request = fetch(SUPABASE_URL + "/rest/v1/products?select=*&order=id", {
+    headers: { apikey: SUPABASE_KEY, Authorization: "Bearer " + SUPABASE_KEY }
+  });
+  const timeout = new Promise((_, reject) => setTimeout(() => reject(new Error("timed out")), 15000));
+  const res = await Promise.race([request, timeout]);
+  if (!res.ok) throw new Error("status " + res.status);
+  return await res.json();
+}
+
+function render(products) {
+  const box = document.getElementById("list");
+  box.textContent = "";
+  const first = products.find(p => p.image_url);
+  if (first) {
+    const v = document.getElementById("visual");
+    v.style.backgroundImage = "url('" + first.image_url.replace(/'/g, "%27") + "')";
+    v.firstChild.textContent = "";
+  }
+  products.forEach(function (p) {
+    const card = document.createElement("div");
+    card.className = "product";
+    if (p.image_url) {
+      const img = document.createElement("img");
+      img.src = p.image_url; img.alt = p.name; img.loading = "lazy";
+      card.appendChild(img);
+    } else {
+      const ni = document.createElement("div");
+      ni.className = "noimg"; ni.textContent = "🥚";
+      card.appendChild(ni);
+    }
+    const body = document.createElement("div");
+    body.className = "pbody";
+    const name = document.createElement("h3"); name.textContent = p.name;
+    const desc = document.createElement("p"); desc.textContent = p.description || "";
+    const price = document.createElement("div"); price.className = "price";
+    price.textContent = "₦" + Number(p.price).toLocaleString();
+    const order = document.createElement("a");
+    order.className = "order"; order.textContent = "Order on WhatsApp";
+    order.target = "_blank"; order.rel = "noopener";
+    order.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("Hello, I want to order: " + p.name + " (₦" + Number(p.price).toLocaleString() + ")");
+    body.append(name, desc, price, order);
+    card.appendChild(body);
+    box.appendChild(card);
+  });
+}
+
+function showError(reason) {
+  const box = document.getElementById("list");
+  box.textContent = "";
+  const s = document.createElement("div");
+  s.className = "state";
+  s.textContent = "We could not load the products right now (" + reason + "). Please check your internet and try again, or call 07030201926.";
+  const b = document.createElement("button");
+  b.textContent = "Try again";
+  b.onclick = loadProducts;
+  s.appendChild(document.createElement("br"));
+  s.appendChild(b);
+  box.appendChild(s);
+}
+
+async function loadProducts() {
+  const cached = readCache();
+  if (cached && cached.length) render(cached);
+  let lastErr = "unknown";
+  for (let i = 0; i < 2; i++) {
+    try {
+      const data = await fetchProducts();
+      writeCache(data);
+      render(data);
+      return;
+    } catch (e) {
+      lastErr = e.message || "network error";
+      await new Promise(r => setTimeout(r, 1500));
+    }
+  }
+  if (!(cached && cached.length)) showError(lastErr);
+}
+loadProducts();
+</script>
+</body>
 </html>
